@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium To‑Do List</title>
+  <!-- Google Fonts for Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>🗒️ Tasks</h1>
+      <p class="app-subtitle">Stay organized and productive</p>
+    </header>
+
+    <section class="task-input-section">
+      <form id="new-task-form">
+        <input type="text" id="new-task-input" placeholder="What needs to be done?" autocomplete="off" required aria-label="New task input" />
+        <button type="submit" class="btn-primary" aria-label="Add task">Add</button>
+      </form>
+    </section>
+
+    <section class="task-list-section">
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+
+    <footer class="app-footer" id="app-footer">
+      <span id="task-count" class="task-count">0 tasks left</span>
+      
+      <div class="task-filters" id="task-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <button id="clear-completed" class="clear-completed-btn">Clear Completed</button>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
